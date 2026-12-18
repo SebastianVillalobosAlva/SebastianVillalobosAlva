@@ -1,6 +1,6 @@
 LLM Evaluation, AI Safety & Interpretability | M.S. Data Science & Analytics, Georgetown University (May 2027) | Ex-Scale AI & Welo Data
 
-I study whether behavior installed in a model's weights works the same way as behavior installed in its activations, and whether you can tell from the inside. Before Georgetown I spent about four years at Scale AI and Welo Data building LLM evaluation frameworks, quality-linting systems, and production ML pipelines. Georgetown TA for seven courses in SQL, ML, and applied AI. Based in Washington, DC, originally from Mexico City.
+I study whether behavior installed in a model's weights works the same way as behavior installed in its activations, and I build evaluations that score fine-tuned models on the actions they take. Before Georgetown I spent over four years at Scale AI and Welo Data building LLM evaluation frameworks, quality-linting systems, and production ML pipelines. Based in Washington, DC, originally from Mexico City.
 
 ### Areas of Interest
 
@@ -35,14 +35,18 @@ I study whether behavior installed in a model's weights works the same way as be
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Amazon Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat&logo=amazonredshift&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Also:** LoRA, activation steering, XGBoost, MCP
+**LLM & ML:** vLLM, LoRA/QLoRA, activation steering, XGBoost, scikit-learn, Pandas, NumPy, Matplotlib/Seaborn · **Serving & monitoring:** FastAPI, Prometheus, Grafana, MCP, Claude Code · **Other languages & data:** TypeScript, R, MATLAB, C, MongoDB, JSONata, bash/Linux
 
 ## Education
 
