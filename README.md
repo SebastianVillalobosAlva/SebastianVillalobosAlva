@@ -12,6 +12,7 @@ I study whether behavior installed in a model's weights works the same way as be
 
 | Project | What it does | Tech |
 |---|---|---|
+| [TuneCheck](https://github.com/SebastianVillalobosAlva/TuneCheck) | Fine-tunes a Qwen3 model and compares it with its base on the actions each takes in a sandboxed tool-using workflow. Code scores each action and flags a candidate that loses 2 or more cases. Validated on one model and one workflow, with one harmful adapter, so there is no detection rate yet. | QLoRA, MCP, Qwen3, Python |
 | [Stoic-Steering](https://github.com/SebastianVillalobosAlva/Stoic-Steering) | Compares activation steering (CAA) with LoRA on Llama-3.2-3B. Under matched decoding, only LoRA moved decisions at the tested strength. An earlier positive CAA result turned out to be a decoding artifact, which I caught and documented. | PyTorch, Transformers, LoRA |
 | [ModelLens](https://github.com/SebastianVillalobosAlva/ModelLens) | Architecture-agnostic interpretability toolkit for transformers, CNNs, RNNs, and SAEs, with an MCP server that exposes it to agent workflows. | PyTorch, MCP |
 | [repo-radar](https://github.com/SebastianVillalobosAlva/repo-radar) | Puts everything in a GitHub repo that needs a person on one page every morning, with an optional map of what a team has built and what is missing. Built with teammates for a class team project. | Python, Claude Code plugin |
