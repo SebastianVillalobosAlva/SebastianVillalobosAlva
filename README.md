@@ -1,6 +1,6 @@
 LLM Evaluation, AI Safety & Interpretability | M.S. Data Science & Analytics, Georgetown University (May 2027) | Ex-Scale AI & Welo Data
 
-I study whether behavior installed in a model's weights works the same way as behavior installed in its activations, and I build evaluations that score fine-tuned models on the actions they take. Before Georgetown I spent over four years at Scale AI and Welo Data building LLM evaluation frameworks, quality-linting systems, and production ML pipelines. Based in Washington, DC, originally from Mexico City.
+Research engineer working on LLM evaluation and interpretability. M.S. Data Science & Analytics at Georgetown (May 2027). Previously 4+ years at Scale AI and Welo Data, on RLHF evaluation and applied data science. Co-authored a NeurIPS 2026 workshop paper on multilingual LLM safety. Based in Washington, DC, from Mexico City.
 
 ### Areas of Interest
 
