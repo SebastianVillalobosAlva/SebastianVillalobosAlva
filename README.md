@@ -15,6 +15,7 @@ I study whether behavior installed in a model's weights works the same way as be
 | [Stoic-Steering](https://github.com/SebastianVillalobosAlva/Stoic-Steering) | Compares activation steering (CAA) with LoRA on Llama-3.2-3B. Under matched decoding, only LoRA moved decisions at the tested strength. An earlier positive CAA result turned out to be a decoding artifact, which I caught and documented. | PyTorch, Transformers, LoRA |
 | [ModelLens](https://github.com/SebastianVillalobosAlva/ModelLens) | Architecture-agnostic interpretability toolkit for transformers, CNNs, RNNs, and SAEs, with an MCP server that exposes it to agent workflows. | PyTorch, MCP |
 | [repo-radar](https://github.com/SebastianVillalobosAlva/repo-radar) | Puts everything in a GitHub repo that needs a person on one page every morning, with an optional map of what a team has built and what is missing. Built with teammates for a class team project. | Python, Claude Code plugin |
+| [Smart AI Gateway](https://github.com/SebastianVillalobosAlva/Smart-AI-Gateway) | Self-healing LLM gateway for banking support. Routes each message to Qwen3-1.7B or Qwen3-4B on vLLM, monitors answer quality, and disables, reroutes or rolls back failing models. Georgetown DSAN 6700 team project (my fork of the team repo). | FastAPI, vLLM, Prometheus, Grafana, Postgres |
 
 ## Experience
 
